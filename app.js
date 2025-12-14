@@ -20,9 +20,9 @@ connectDB();
 app.use(
   cors({
     origin: [
-      "http://localhost:3000",
-      "http://localhost:5173",
-      "https://store-frontend-two.vercel.app",
+      // "http://localhost:3000",
+      // "http://localhost:5173",
+      "https://shamsi-store.vercel.app",
     ],
     credentials: true,
   })
